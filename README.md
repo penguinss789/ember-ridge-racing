@@ -1,8 +1,8 @@
 # Ember Ridge Grand Prix
 
-[![make.fun competition](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/penguinss789/ember-ridge-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![reward](https://make.fun/badge/penguinss789/ember-ridge-racing/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/penguinss789/ember-ridge-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/penguinss789/ember-ridge-racing/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A top-down arcade racer on a fictional mountain circuit. Three laps, six cars,
 one hairpin that punishes late braking. Built for the make.fun competition
